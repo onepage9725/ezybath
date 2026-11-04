@@ -89,7 +89,7 @@ const imageLightboxImg = document.querySelector('#image-lightbox-img');
 const beforeAfterSlider = document.querySelector('[data-before-after]');
 
 const cart = [];
-let currentLanguage = 'en';
+let currentLanguage = 'zh';
 const WHATSAPP_NUMBER = '601153393494';
 const WHATSAPP_MESSAGE_BY_LANG = {
   en: 'I am interested to EzyBath product.',
@@ -1328,5 +1328,5 @@ if (langEnBtn) {
 }
 
 takeI18nSnapshot();
-applyLanguage('en');
+applyLanguage('zh');
 initBeforeAfterSlider();
