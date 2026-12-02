@@ -307,8 +307,13 @@ const I18N_BINDINGS = [
   { key: 'package3Name', selector: '.package-card .package-name', index: 2 },
   { key: 'package3Promo', selector: '.package-card .package-promo', index: 2 },
   { key: 'package3Original', selector: '.package-card .package-original', index: 2 },
+  { key: 'package3Item1', selector: '.package-card .package-items li', index: 2 },
   { key: 'package3Item2', selector: '.package-card .package-items li', index: 3 },
   { key: 'package3Item3', selector: '.package-card .package-items li', index: 4 },
+  { key: 'package3Item4', selector: '.package-card .package-items li', index: 5 },
+  { key: 'package3Item5', selector: '.package-card .package-items li', index: 6 },
+  { key: 'package3Item6', selector: '.package-card .package-items li', index: 7 },
+  { key: 'package3Item7', selector: '.package-card .package-items li', index: 8 },
   { key: 'package3AddBtn', selector: '.package-card .add-cart-btn', index: 2 },
   { key: 'topAwardAria', selector: '#top-award', attr: 'aria-label' },
   { key: 'topAwardKicker', selector: '.top-award-kicker' },
@@ -456,11 +461,16 @@ const EN_TRANSLATIONS = {
   package2Original: 'Original Price: RM654',
   package2AddBtn: 'ADD TO CART',
   package3Badge: 'Best Value',
-  package3Name: 'Value Package',
-  package3Promo: 'Buy 5 +RM1 Get RM1200 gifts',
-  package3Original: 'Original Price: RM2192',
-  package3Item2: 'HH Limited Hair Dryer x1',
-  package3Item3: 'RM111 Voucher x1',
+  package3Name: '12.12 YEAR-END BUNDLE',
+  package3Promo: 'BUY 4, GET 2 FREE + 17 EXTRA GIFTS',
+  package3Original: 'RM1,788',
+  package3Item1: '6 × EzyBath (500 ml each)',
+  package3Item2: '1 × 100s Gold-Embroidered Tencel Cooling Quilt worth RM188',
+  package3Item3: 'RM128 Instant Discount Voucher',
+  package3Item4: 'Free Shipping',
+  package3Item5: '12 × RM12 Rebate Vouchers',
+  package3Item6: '30-Day Money-Back Guarantee if you see no results',
+  package3Item7: '1-on-1 Skin Consultation',
   package3AddBtn: 'ADD TO CART',
   topAwardAria: 'Asia Top 100 Favourite Product Award',
   topAwardKicker: 'Asia Top 100 Favourite Product Award',
@@ -584,8 +594,8 @@ const EN_TRANSLATIONS = {
 };
 
 const PACKAGE_NAME_BY_LANG = {
-  zh: ['EzyBath 套装 RM198', 'EzyBath 套装 RM396', 'EzyBath 套装 RM991'],
-  en: ['EzyBath Package RM198', 'EzyBath Package RM396', 'EzyBath Package RM991'],
+  zh: ['EzyBath 套装 RM198', 'EzyBath 套装 RM396', 'EzyBath 套装 RM744'],
+  en: ['EzyBath Package RM198', 'EzyBath Package RM396', 'EzyBath Package RM744'],
 };
 
 const i18nOriginalSnapshot = new Map();
