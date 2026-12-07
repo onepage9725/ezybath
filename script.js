@@ -315,6 +315,45 @@ const I18N_BINDINGS = [
   { key: 'package3Item6', selector: '.package-card .package-items li', index: 7 },
   { key: 'package3Item7', selector: '.package-card .package-items li', index: 8 },
   { key: 'package3AddBtn', selector: '.package-card .add-cart-btn', index: 2 },
+  { key: 'featuredKicker', selector: '#featured-picks .featured-picks-head .eyebrow' },
+  { key: 'featuredTitle', selector: '#featured-picks .featured-picks-head h2' },
+  { key: 'featured1Name', selector: '#featured-picks .package-name', index: 0 },
+  { key: 'featured1Desc1', selector: '#featured-picks .package-items li', index: 0 },
+  { key: 'featured1Desc2', selector: '#featured-picks .package-items li', index: 1 },
+  { key: 'featured1Desc3', selector: '#featured-picks .package-items li', index: 2 },
+  { key: 'featured1Desc4', selector: '#featured-picks .package-items li', index: 3 },
+  { key: 'featured1Btn', selector: '#featured-picks .add-cart-btn', index: 0 },
+  { key: 'featured2Name', selector: '#featured-picks .package-name', index: 1 },
+  { key: 'featured2Desc1', selector: '#featured-picks .package-items li', index: 4 },
+  { key: 'featured2Desc2', selector: '#featured-picks .package-items li', index: 4 },
+  { key: 'featured2Btn', selector: '#featured-picks .add-cart-btn', index: 1 },
+  { key: 'featured3Name', selector: '#featured-picks .package-name', index: 2 },
+  { key: 'featured3Desc1', selector: '#featured-picks .package-items li', index: 5 },
+  { key: 'featured3Desc2', selector: '#featured-picks .package-items li', index: 6 },
+  { key: 'featured3Desc3', selector: '#featured-picks .package-items li', index: 7 },
+  { key: 'featured3Desc4', selector: '#featured-picks .package-items li', index: 7 },
+  { key: 'featured3Desc5', selector: '#featured-picks .package-items li', index: 7 },
+  { key: 'featured3Btn', selector: '#featured-picks .add-cart-btn', index: 2 },
+  { key: 'featured4Name', selector: '#featured-picks .package-name', index: 3 },
+  { key: 'featured4Desc1', selector: '#featured-picks .package-items li', index: 8 },
+  { key: 'featured4Desc2', selector: '#featured-picks .package-items li', index: 9 },
+  { key: 'featured4Desc3', selector: '#featured-picks .package-items li', index: 10 },
+  { key: 'featured4Btn', selector: '#featured-picks .add-cart-btn', index: 3 },
+  { key: 'featured5Name', selector: '#featured-picks .package-name', index: 4 },
+  { key: 'featured5Desc1', selector: '#featured-picks .package-items li', index: 11 },
+  { key: 'featured5Desc2', selector: '#featured-picks .package-items li', index: 11 },
+  { key: 'featured5Btn', selector: '#featured-picks .add-cart-btn', index: 4 },
+  { key: 'featured6Name', selector: '#featured-picks .package-name', index: 5 },
+  { key: 'featured6Desc1', selector: '#featured-picks .package-items li', index: 12 },
+  { key: 'featured6Desc2', selector: '#featured-picks .package-items li', index: 12 },
+  { key: 'featured6Btn', selector: '#featured-picks .add-cart-btn', index: 5 },
+  { key: 'featured7Name', selector: '#featured-picks .package-name', index: 6 },
+  { key: 'featured7Desc1', selector: '#featured-picks .package-items li', index: 13 },
+  { key: 'featured7Desc2', selector: '#featured-picks .package-items li', index: 14 },
+  { key: 'featured7Desc3', selector: '#featured-picks .package-items li', index: 15 },
+  { key: 'featured7Desc4', selector: '#featured-picks .package-items li', index: 15 },
+  { key: 'featured7Desc5', selector: '#featured-picks .package-items li', index: 15 },
+  { key: 'featured7Btn', selector: '#featured-picks .add-cart-btn', index: 6 },
   { key: 'topAwardAria', selector: '#top-award', attr: 'aria-label' },
   { key: 'topAwardKicker', selector: '.top-award-kicker' },
   { key: 'topAwardTitle', selector: '.top-award-head h2' },
@@ -472,6 +511,45 @@ const EN_TRANSLATIONS = {
   package3Item6: '30-Day Money-Back Guarantee if you see no results',
   package3Item7: '1-on-1 Skin Consultation',
   package3AddBtn: 'ADD TO CART',
+  featuredKicker: 'Store Picks',
+  featuredTitle: 'EZYBATH Featured Products',
+  featured1Name: 'EZYBATH 1000mAh Mini Power Bank (4-in-1 Cable)',
+  featured1Desc1: 'Lightning, Type-C, Micro-USB, USB-A',
+  featured1Desc2: '1000mAh',
+  featured1Desc3: 'Mint Green',
+  featured1Desc4: 'CCC Certified',
+  featured1Btn: 'ADD TO CART',
+  featured2Name: 'EZYBATH 100s Tencel Cooling Quilt',
+  featured2Desc1: 'Enjoy a smooth, cool-to-the-touch feel with the EZYBATH 100s Tencel Cooling Quilt',
+  featured2Desc2: 'Enjoy a smooth, cool-to-the-touch feel with the EZYBATH 100s Tencel Cooling Quilt',
+  featured2Btn: 'ADD TO CART',
+  featured3Name: 'EZYBATH Soft Facial Towels',
+  featured3Desc1: 'Soft facial towels with a thick pearl texture',
+  featured3Desc2: 'Pull out one sheet at a time',
+  featured3Desc3: 'Pack Size: 30 sheets per pack',
+  featured3Desc4: 'Pack Size: 30 sheets per pack',
+  featured3Desc5: 'Pack Size: 30 sheets per pack',
+  featured3Btn: 'ADD TO CART',
+  featured4Name: 'EZYBATH Cooling Sun Protection Jacket (Hooded Zip)',
+  featured4Desc1: 'A lightweight, breathable jacket with a cool-touch feel',
+  featured4Desc2: 'Light and airy design for more comfortable daily sun protection.',
+  featured4Desc3: 'Colour: Mint Green',
+  featured4Btn: 'ADD TO CART',
+  featured5Name: 'EZYBATH Antibacterial Cotton Towel',
+  featured5Desc1: 'Soft cotton terry texture, suitable for face, hands, or after-bath drying.',
+  featured5Desc2: 'A soft cotton terry towel for drying your face, hands or body.',
+  featured5Btn: 'ADD TO CART',
+  featured6Name: 'EZYBATH Non-Slip Absorbent Bath Mat',
+  featured6Desc1: 'Deep green oval bath mat with absorbent surface and non-slip base.',
+  featured6Desc2: 'Bath mat with an absorbent surface and non-slip design',
+  featured6Btn: 'ADD TO CART',
+  featured7Name: 'EZYBATH 30ml Travel Pack',
+  featured7Desc1: 'Compact 30ml body wash with a screw cap',
+  featured7Desc2: 'Easy to pack for trips, overnight stays and post-workout showers',
+  featured7Desc3: 'Small and portable for short trips and overnight stays',
+  featured7Desc4: 'Convenient for shower use after exercise without taking extra space',
+  featured7Desc5: 'Size: 30ml × 1 bottle',
+  featured7Btn: 'ADD TO CART',
   topAwardAria: 'Asia Top 100 Favourite Product Award',
   topAwardKicker: 'Asia Top 100 Favourite Product Award',
   topAwardTitle: 'Asia Top 100 Favourite Product Award',
@@ -577,7 +655,7 @@ const EN_TRANSLATIONS = {
   cartDrawerAria: 'Shopping cart and checkout',
   cartTitle: 'Shopping Cart',
   cartCloseAria: 'Close cart',
-  cartEmpty: 'Your shopping cart is currently empty. Please select a package first.',
+  cartEmpty: 'Your shopping cart is currently empty. Please select products first.',
   subtotalLabel: 'Subtotal',
   footerBrandText:
     'Malaysia\'s Only Treatment Approach That Uses “Antibacterial & Itch Relief First, Followed by Deep Cellular Repair” to Achieve Itch Relief 🔥 Now Available at 10+ Pharmacies Across Malaysia',
@@ -597,6 +675,29 @@ const PACKAGE_NAME_BY_LANG = {
   zh: ['EzyBath 套装 RM198', 'EzyBath 套装 RM396', 'EzyBath 套装 RM744'],
   en: ['EzyBath Package RM198', 'EzyBath Package RM396', 'EzyBath Package RM744'],
 };
+
+const FEATURED_NAME_BY_LANG = {
+  zh: [
+    'EZYBATH 1000mAh 迷你充电宝（全能4线）',
+    'EZYBATH 100s金绣天丝冰凉被',
+    'EZYBATH 无菌柔软巾',
+    'EZYBATH 冰丝透气防晒衣（连帽拉链款）',
+    'EZYBATH 纯棉抗菌毛巾',
+    'EZYBATH 浴室防滑吸水垫',
+    'EZYBATH 30ml 旅行装沐浴露',
+  ],
+  en: [
+    'EZYBATH 1000mAh Mini Power Bank (4-in-1 Cable)',
+    'EZYBATH 100s Tencel Cooling Quilt',
+    'EZYBATH Soft Facial Towels',
+    'EZYBATH Cooling Sun Protection Jacket (Hooded Zip)',
+    'EZYBATH Antibacterial Cotton Towel',
+    'EZYBATH Non-Slip Absorbent Bath Mat',
+    'EZYBATH 30ml Travel Body Wash',
+  ],
+};
+
+const FEATURED_EN_HIDDEN_DESC_INDEXES = new Set([9]);
 
 const i18nOriginalSnapshot = new Map();
 
@@ -651,6 +752,27 @@ function updatePackageButtonDatasetNames(lang) {
       return;
     }
     button.dataset.name = names[index];
+  });
+}
+
+function updateFeaturedButtonDatasetNames(lang) {
+  const names = FEATURED_NAME_BY_LANG[lang] || FEATURED_NAME_BY_LANG.zh;
+  const featuredButtons = document.querySelectorAll('#featured-picks .add-cart-btn');
+
+  featuredButtons.forEach((button, index) => {
+    if (!names[index]) {
+      return;
+    }
+    button.dataset.name = names[index];
+  });
+}
+
+function updateFeaturedDescriptionVisibility(lang) {
+  const descItems = document.querySelectorAll('#featured-picks .featured-pick-card .package-items li');
+  const hiddenIndexes = lang === 'en' ? FEATURED_EN_HIDDEN_DESC_INDEXES : new Set();
+
+  descItems.forEach((item, index) => {
+    item.hidden = hiddenIndexes.has(index);
   });
 }
 
@@ -749,6 +871,8 @@ function applyLanguage(lang) {
   }
 
   updatePackageButtonDatasetNames(currentLanguage);
+  updateFeaturedButtonDatasetNames(currentLanguage);
+  updateFeaturedDescriptionVisibility(currentLanguage);
   updateCartFabLabel(currentLanguage);
   updateWhatsAppLink(currentLanguage);
   renderTestimonialLoop();
